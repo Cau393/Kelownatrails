@@ -152,7 +152,16 @@ function AddGroupMember(lastName, firstName) {
 */
 function RemoveGroupMember() {
 
-	throw "ERROR! You must work in this function before to send to Staging Environment!";
+	if (membersLst.options.length > 0) {
+		if (membersLst.selectedIndex >= 0) {
+			membersLst.remove(membersLst.selectedIndex);
+			discRate.value = "";
+		} else {
+			throw "Please select a group member to delete!";
+		}
+	} else {
+		throw "There are no group members to delete!";
+	}
 
 }
 

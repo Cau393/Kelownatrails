@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "staging": "statingkelowna-5a75b",
+    "testing": "testingkelowna-e5791"
+  },
+  "targets": {},
+  "etags": {}
+}
